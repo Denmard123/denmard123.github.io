@@ -1,5 +1,5 @@
 # robots.txt for https://denmard123.github.io/
-# Generated: 2026-12-26T04:05:56.446Z
+# Generated: 2026-12-27T03:48:25.731Z
 
 User-agent: *
 Allow: /
